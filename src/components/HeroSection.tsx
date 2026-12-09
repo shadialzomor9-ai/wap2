@@ -75,14 +75,12 @@ const HeroSection = ({
 
           {/* Title */}
           <motion.h1 initial={{
-          opacity: 0,
           y: 30
         }} animate={{
-          opacity: 1,
           y: 0
         }} transition={{
           duration: 0.6,
-          delay: 0.2
+          delay: 0
         }} className="text-5xl md:text-7xl font-black mb-6 glow-text">
             مسرّعة الأعمال{" "}
             <span className="text-primary">وثبة</span>
@@ -90,14 +88,12 @@ const HeroSection = ({
 
           {/* Subtitle */}
           <motion.p initial={{
-          opacity: 0,
           y: 20
         }} animate={{
-          opacity: 1,
           y: 0
         }} transition={{
           duration: 0.6,
-          delay: 0.4
+          delay: 0
         }} className="text-xl md:text-2xl text-muted-foreground mb-12 leading-relaxed">انطلق نحو النجاح مع برنامج تسريع الأعمال للشركات الناشئة في اليمن</motion.p>
 
           {/* Features Pills */}
