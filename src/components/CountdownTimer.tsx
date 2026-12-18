@@ -2,8 +2,8 @@ import { motion } from "framer-motion";
 import { useState, useEffect } from "react";
 import { Clock } from "lucide-react";
 
-export const APPLICATION_START_DATE = new Date("2026-11-15T07:37:00Z").getTime();
-export const APPLICATION_DURATION = ((33 * 24 + 10) * 60 * 60 + 24 * 60 + 25) * 1000;
+export const APPLICATION_START_DATE = new Date("2026-12-18T19:10:00Z").getTime();
+export const APPLICATION_DURATION = ((7 * 24 + 21) * 60 * 60) * 1000;
 export const APPLICATION_END_DATE = APPLICATION_START_DATE + APPLICATION_DURATION;
 
 export const getCountdown = (now: number) => {
